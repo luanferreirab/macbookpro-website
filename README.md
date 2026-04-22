@@ -89,8 +89,7 @@ Certifique-se de ter o seguinte instalado na sua máquina:
 **Clonando o Repositório**
 
 ```bash
-git clone https://github.com/adrianhajdin/gsap_macbook_landing.git
-cd gsap_macbook_landing
+git clone https://github.com/luanferreirab/macbookpro-website.git
 ```
 
 **Instalação**
