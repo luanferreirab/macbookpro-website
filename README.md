@@ -28,12 +28,6 @@
 5. 🔗 [Links](#links)
 6. 🚀 [Mais](#more)
 
-## 🚨 Tutorial
-
-Se você prefere aprender visualmente, este é o recurso perfeito para você. Siga nosso tutorial para aprender a construir projetos como estes passo a passo de forma amigável para iniciantes!
-
-<a href="https://youtu.be/DEeaT6FxEws" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/1736fca5-a031-4854-8c09-bc110e3bc16d" /></a>
-
 ## <a name="introduction">✨ Introdução</a>
 
 Site 3D no estilo Apple construído com React, Three.js, GSAP e TailwindCSS! Apresente produtos em cenas 3D imersivas, modelos animados por rolagem e seções fixadas. Com design responsivo, animações de timeline suaves e transições de imagem visualmente impressionantes—perfeito para desenvolvedores criando experiências web interativas e modernas.
